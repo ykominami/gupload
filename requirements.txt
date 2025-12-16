@@ -12,4 +12,4 @@ rich==14.1.0
 textual==6.1.0
 typing-extensions==4.15.0
 uc-micro-py==1.0.3
-urllib3==2.5.0
+urllib3==2.6.0
